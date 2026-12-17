@@ -2,7 +2,7 @@ import type { JSONSchemaType } from 'ajv';
 import fs from 'fs';
 import path from 'path';
 
-import type { AsyncAPITool } from '@/types/scripts/tools';
+import type { AsyncAPITool, ToolsListObject } from '@/types/scripts/tools';
 
 import { logger } from '../../scripts/helpers/logger';
 import { combineTools, getFinalTool, shouldIgnoreTool } from '../../scripts/tools/combine-tools';
@@ -620,7 +620,7 @@ describe('combineTools with ignore file', () => {
   });
 
   it('should log "no repo" for ignored tools without repoUrl', async () => {
-    const automatedWithNoRepo = {
+    const automatedWithNoRepo: ToolsListObject = {
       category1: {
         description: 'Category 1',
         toolsList: [

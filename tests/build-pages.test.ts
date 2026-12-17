@@ -79,7 +79,7 @@ describe('copyAndRenameFiles', () => {
     };
     const readdirSyncSpy = jest
       .spyOn(fs, 'readdirSync')
-      .mockReturnValue([nonDirectoryNonFile] as unknown as fs.Dirent[]);
+      .mockReturnValue([nonDirectoryNonFile] as unknown as ReturnType<typeof fs.readdirSync>);
 
     copyAndRenameFiles(SRC_DIR, TARGET_DIR);
 

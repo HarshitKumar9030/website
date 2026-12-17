@@ -9,7 +9,7 @@ type IAnnouncementHeroProps = Readonly<{
 
 /**
  * @param {string} props.className - The class name of the announcement hero
- * @description The announcement hero - displays one rotating banner that changes every 2 seconds
+ * @description The announcement hero - displays one rotating banner that changes every 5 seconds
  */
 export default function AnnouncementHero({ className = '' }: IAnnouncementHeroProps) {
   const [currentIndex, setCurrentIndex] = useState(0);
